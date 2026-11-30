@@ -1,4 +1,4 @@
-particlesJS("particles-js", {
+particlesJS("fundo-particulas", {
   particles: {
     number: { value: 200, density: { enable: true, value_area: 800 } },
     color: { value: "#1348f5" },
@@ -54,7 +54,7 @@ particlesJS("particles-js", {
   retina_detect: true,
 });
 
-gsap.from(".titulo", {
+gsap.from(".nome-destaque", {
   y: -50,
   opacity: 0,
   duration: 1,
@@ -70,7 +70,7 @@ gsap.from("header .lead", {
   ease: "power3.out",
 });
 
-gsap.from(".profile-img", {
+gsap.from(".foto-perfil", {
   x: -100,
   opacity: 0,
   duration: 1.2,
@@ -78,7 +78,7 @@ gsap.from(".profile-img", {
   ease: "power3.out",
 });
 
-gsap.from(".sobre h2", {
+gsap.from(".sobre-mim h2", {
   y: 100,
   opacity: 0,
   scale: 0,
@@ -88,14 +88,14 @@ gsap.from(".sobre h2", {
 
 gsap.registerPlugin(ScrollTrigger);
 
-gsap.from(".skill-card", {
+gsap.from(".cartao-competencia", {
   opacity: 0,
   y: 100,
   // duration: 1,
   stagger: 0.2,
 
   scrollTrigger: {
-    trigger: "#skills",
+    trigger: "#competencias",
     start: "top 80%",
     // toggleActions: "play reverse play reverse",
     scrub: 1,

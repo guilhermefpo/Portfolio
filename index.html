@@ -24,25 +24,22 @@
   </head>
 
   <body>
-    <div id="particles-js"></div>
+    <div id="fundo-particulas"></div>
 
     <header class="text-center py-5">
-      <h1 class="titulo">Guilherme Fernando</h1>
+      <h1 class="nome-destaque">Guilherme Fernando</h1>
       <p class="lead">
         Estudante de Desenvolvimento de Software Multiplataforma
       </p>
-      <a href="certificados.html" class="btn btn-outline-info btn-sm"
-        >Certificados</a
-      >
       <a
         href="imagens/Guilherme Vaga PIT.pdf"
         class="btn btn-outline-info btn-sm"
         target="_blank"
-        >Currículo</a
+        >Curr&iacute;culo</a
       >
     </header>
 
-    <section class="hero container py-5">
+    <section class="apresentacao container py-5">
       <div
         class="row align-items-center justify-content-center text-center text-md-start"
       >
@@ -50,69 +47,61 @@
           <img
             src="imagens/foto_guilherme2.jpg"
             alt="Foto de perfil"
-            class="profile-img"
+            class="foto-perfil"
           />
         </div>
         <div class="col-md-6">
-          <h2><span id="typed"></span><span class="cursor"></span></h2>
-          <p class="mt-3">
-            Estudante de Desenvolvimento de Software Multiplataforma. Buscando
-            unir lógica e design para criar experiências digitais únicas.
-          </p>
+          <h2><span id="texto-digitado"></span><span class="cursor-digitacao"></span></h2>
+          <p class="mt-3">Estudante de Desenvolvimento de Software Multiplataforma. Uno l&oacute;gica e design para criar experi&ecirc;ncias digitais &uacute;teis e intuitivas.</p>
         </div>
       </div>
     </section>
 
-    <section class="sobre text-center py-5">
+    <section class="sobre-mim text-center py-5">
       <h2>Sobre mim</h2>
-      <p class="sobre-text">
-        Sou de São José dos Campos-SP e sempre fui apaixonado por tecnologia. Em
-        2019, tive um professor que me apresentou à programação e desde então
-        venho buscando crescer nessa área que não para de evoluir. Quero
-        aprender, ensinar e criar projetos que façam diferença.
-      </p>
+      <p class="texto-sobre">Sou de S&atilde;o Jos&eacute; dos Campos e conheci a programa&ccedil;&atilde;o em 2019. Desde ent&atilde;o, sigo aprendendo e criando projetos que fazem a diferen&ccedil;a.</p>
     </section>
 
-    <section id="skills" class="container text-center py-5">
-      <h2>Hard Skills</h2>
+    <section id="competencias" class="container text-center py-5">
+      <h2>Compet&ecirc;ncias t&eacute;cnicas</h2>
 
-      <div class="skills-grid">
-        <div class="skill-card">
+      <div class="grade-competencias">
+        <div class="cartao-competencia">
           <i class="devicon-html5-plain colored"></i>
           <span>HTML5</span>
         </div>
 
-        <div class="skill-card">
+        <div class="cartao-competencia">
           <i class="devicon-css3-plain colored"></i>
           <span>CSS3</span>
         </div>
 
-        <div class="skill-card">
+        <div class="cartao-competencia">
           <i class="devicon-javascript-plain colored"></i>
           <span>JavaScript</span>
         </div>
 
-        <div class="skill-card">
+        <div class="cartao-competencia">
           <i class="devicon-typescript-plain colored"></i>
           <span>TypeScript</span>
         </div>
 
-        <div class="skill-card">
+        <div class="cartao-competencia">
           <i class="devicon-mysql-original colored"></i>
           <span>MySQL</span>
         </div>
 
-        <div class="skill-card">
+        <div class="cartao-competencia">
           <i class="devicon-git-plain colored"></i>
           <span>Git</span>
         </div>
 
-        <div class="skill-card">
+        <div class="cartao-competencia">
           <i class="devicon-nodejs-plain colored"></i>
           <span>Node.js</span>
         </div>
 
-        <div class="skill-card">
+        <div class="cartao-competencia">
           <i class="devicon-react-original colored"></i> <span>React.js</span>
         </div>
       </div>
@@ -123,186 +112,72 @@
       <div class="container mt-4">
         <div class="row justify-content-center g-4">
           <div class="col-md-4 col-sm-6">
-            <div
-              class="card bg-transparent border-info text-center shadow-sm h-100"
-            >
-              <div class="img-container">
-                <img
-                  src="imagens/Api.jpeg"
-                  class="card-img-top"
-                  alt="Projeto API"
-                />
-              </div>
+            <div class="card bg-transparent border-info text-center shadow-sm h-100">
+              <div class="moldura-imagem"><img src="imagens/Api.jpeg" class="card-img-top" alt="Projeto API" /></div>
               <div class="card-body">
-                <h5 class="card-title">Projeto Api 1°Semestre</h5>
-                <p>
-                  Super projeto API em grupo, fiquei responsável na primeira
-                  Sprint pelo Back-End Google Colab criando gráficos, na segunda
-                  Sprint estive no Front-End, terceira Sprint voltei pro
-                  back-end para implementação do banco de dados.
-                </p>
-                <a
-                  href="https://github.com/guilhermefpo/CodeWave"
-                  target="_blank"
-                  class="btn btn-info btn-sm m-1"
-                  >Código</a
-                >
+                <h5 class="card-title titulo-projeto">Projeto API &mdash; 1&ordm; semestre</h5>
+                <p>Projeto acad&ecirc;mico em equipe. Atuei no back-end com Google Colab e gr&aacute;ficos, no front-end e na integra&ccedil;&atilde;o com o banco de dados.</p>
+                <a href="https://github.com/guilhermefpo/CodeWave" target="_blank" class="btn btn-info btn-sm m-1">C&oacute;digo</a>
               </div>
             </div>
           </div>
-
           <div class="col-md-4 col-sm-6">
-            <div
-              class="card bg-transparent border-info text-center shadow-sm h-100"
-            >
-              <div class="img-container">
-                <img
-                  src="imagens/API2°.png"
-                  class="card-img-top"
-                  alt="Site Universidade"
-                />
-              </div>
+            <div class="card bg-transparent border-info text-center shadow-sm h-100">
+              <div class="moldura-imagem"><img src="imagens/API2%C2%B0.png" class="card-img-top" alt="Plataforma de normas aeron&aacute;uticas" /></div>
               <div class="card-body">
-                <h5 class="card-title">API 2° Semestre</h5>
-                <p>
-                  Projeto em parceria com a Akaer, foi proposto uma plataforma
-                  para os auxiliar a mexer com normas aeronáuticas. Atuei como
-                  DevTeam no Front-End nas três sprints e tive uma introdução ao
-                  back-end nesse projeto na 1° Sprint.
-                </p>
-                <a
-                  href="https://github.com/Giommn/CodeWave-2DSM-API"
-                  target="_blank"
-                  class="btn btn-info btn-sm m-1"
-                  >Código</a
-                >
+                <h5 class="card-title titulo-projeto">Projeto API &mdash; 2&ordm; semestre</h5>
+                <p>Plataforma criada com a Akaer para facilitar a consulta de normas aeron&aacute;uticas. Atuei no front-end nas tr&ecirc;s sprints e tive meu primeiro contato com o back-end.</p>
+                <a href="https://github.com/Giommn/CodeWave-2DSM-API" target="_blank" class="btn btn-info btn-sm m-1">C&oacute;digo</a>
               </div>
             </div>
           </div>
-
           <div class="col-md-4 col-sm-6">
-            <div
-              class="card bg-transparent border-info text-center shadow-sm h-100"
-            >
-              <div class="img-container">
-                <img
-                  src="imagens/Patshop.png"
-                  class="card-img-top"
-                  alt="Cadastro Devs"
-                />
-              </div>
+            <div class="card bg-transparent border-info text-center shadow-sm h-100">
+              <div class="moldura-imagem"><img src="imagens/Api3.png" class="card-img-top" alt="Sistema de gest&atilde;o log&iacute;stica" /></div>
               <div class="card-body">
-                <h5 class="card-title">Petshop</h5>
-                <p>Projeto introdutório no Next.js.</p>
-                <a
-                  href="https://github.com/guilhermefpo/Petshop"
-                  target="_blank"
-                  class="btn btn-info btn-sm m-1"
-                  >Código</a
-                >
-                <a
-                  href="petshop-sandy.vercel.app"
-                  target="_blank"
-                  class="btn btn-outline-info btn-sm m-1"
-                  >Projeto</a
-                >
+                <h5 class="card-title titulo-projeto">Projeto API &mdash; 3&ordm; semestre</h5>
+                <p>Sistema para a Newe acompanhar motoristas, viagens e rentabilidade. Contribu&iacute; no front-end e no back-end, com a cria&ccedil;&atilde;o de endpoints e p&aacute;ginas.</p>
+                <a href="https://github.com/FATCK06/ProjectAPI_ThirdSemester" target="_blank" class="btn btn-info btn-sm m-1">C&oacute;digo</a>
               </div>
             </div>
           </div>
-
           <div class="col-md-4 col-sm-6">
-            <div
-              class="card bg-transparent border-info text-center shadow-sm h-100"
-            >
-              <div class="img-container">
-                <img
-                  src="imagens/voleiloja.jpeg"
-                  class="card-img-top"
-                  alt="Vôlei Loja"
-                />
-              </div>
+            <div class="card bg-transparent border-info text-center shadow-sm h-100">
+              <div class="moldura-imagem"><img src="imagens/Audiobook.png" class="card-img-top" alt="Audiobook" /></div>
               <div class="card-body">
-                <h5 class="card-title">Loja Vôlei</h5>
-                <p>Atividade/Projeto com bootstrap 5.</p>
-                <a
-                  href="https://github.com/guilhermefpo/Loja-Volei"
-                  target="_blank"
-                  class="btn btn-info btn-sm m-1"
-                  >Código</a
-                >
-                <a
-                  href="https://volei-rho.vercel.app/"
-                  target="_blank"
-                  class="btn btn-outline-info btn-sm m-1"
-                  >Projeto</a
-                >
+                <h5 class="card-title titulo-projeto">Audiobook</h5>
+                <p>Aplicativo de audiolivros desenvolvido com React.</p>
+                <a href="https://github.com/guilhermefpo/Audiobook" target="_blank" class="btn btn-info btn-sm m-1">C&oacute;digo</a>
+                <a href="https://audiobook-inky-zeta.vercel.app/" target="_blank" class="btn btn-outline-info btn-sm m-1">Acessar projeto</a>
               </div>
             </div>
           </div>
-
           <div class="col-md-4 col-sm-6">
-            <div
-              class="card bg-transparent border-info text-center shadow-sm h-100"
-            >
-              <div class="img-container">
-                <img
-                  src="imagens/Audiobook.png"
-                  class="card-img-top"
-                  alt="Audiobook"
-                />
-              </div>
+            <div class="card bg-transparent border-info text-center shadow-sm h-100">
+              <div class="moldura-imagem"><img src="imagens/Pinterest.png" class="card-img-top" alt="Projeto inspirado no Pinterest" /></div>
               <div class="card-body">
-                <h5 class="card-title">Audiobook</h5>
-                <p>Projeto com React.js</p>
-                <a
-                  href="https://github.com/guilhermefpo/Audiobook"
-                  target="_blank"
-                  class="btn btn-info btn-sm m-1"
-                  >Código</a
-                >
-                <a
-                  href="https://audiobook-inky-zeta.vercel.app/"
-                  target="_blank"
-                  class="btn btn-outline-info btn-sm m-1"
-                  >Projeto</a
-                >
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-4 col-sm-6">
-            <div
-              class="card bg-transparent border-info text-center shadow-sm h-100"
-            >
-              <div class="img-container">
-                <img
-                  src="imagens/Pinterest.png"
-                  class="card-img-top"
-                  alt="Fake-Pinterest"
-                />
-              </div>
-              <div class="card-body">
-                <h5 class="card-title">Fake-Pinterest</h5>
-                <p>
-                  Projeto Flask, objetivo aprendizagem no framework, prática que
-                  envolve a construção de banco de dados.
-                </p>
-                <a
-                  href="https://github.com/guilhermefpo/Fake-Pinterest"
-                  target="_blank"
-                  class="btn btn-info btn-sm m-1"
-                  >Código</a
-                >
-                <a
-                  href="https://fakepinterest-pm69.onrender.com/"
-                  target="_blank"
-                  class="btn btn-outline-info btn-sm m-1"
-                  >Projeto</a
-                >
+                <h5 class="card-title titulo-projeto">Fake Pinterest</h5>
+                <p>Projeto em Flask para praticar o framework e a integra&ccedil;&atilde;o com banco de dados.</p>
+                <a href="https://github.com/guilhermefpo/Fake-Pinterest" target="_blank" class="btn btn-info btn-sm m-1">C&oacute;digo</a>
+                <a href="https://fakepinterest-pm69.onrender.com/" target="_blank" class="btn btn-outline-info btn-sm m-1">Acessar projeto</a>
               </div>
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="certificados" id="certificados">
+      <h2>Certificados</h2>
+      <div class="certificado">
+        <img src="imagens/Escola de Inovadores.png" alt="Escola de Inovadores">
+        <p>Escola de Inovadores</p>
+        <a href="imagens/CERTIFICADO Escola de Inovadores 2025-2.pdf" class="btn btn-outline-info btn-sm m-1" download>Baixar</a>
+      </div>
+      <div class="certificado">
+        <img src="imagens/FGV Scrum.png" alt="FGV Scrum">
+        <p>FGV Scrum</p>
+        <a href="imagens/ScrumFGVpdf.pdf" class="btn btn-outline-info btn-sm m-1" download>Baixar</a>
       </div>
     </section>
 
@@ -311,7 +186,7 @@
       <p>
         <i class="fa-solid fa-envelope"></i> gfernandoportelaoliveira@gmail.com
       </p>
-      <div class="social-links mt-2">
+      <div class="redes-sociais mt-2">
         <a href="https://github.com/guilhermefpo" target="_blank"
           ><i class="fab fa-github"></i
         ></a>
@@ -327,7 +202,7 @@
     </footer>
 
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdn.jsdelivr.net/npm/texto-digitado.js@2.0.12"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
     <script src="script.js"></script>
