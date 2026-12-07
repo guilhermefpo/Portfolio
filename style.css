@@ -329,8 +329,21 @@ footer > h2::after {
 }
 
 .card-body > p {
+  margin: 0 0 1rem;
   color: #38bdf8;
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.card-body > p strong {
+  display: inline-block;
+  margin-top: 0.55rem;
+  color: #7dd3fc;
+}
+
+.card-body > p strong:first-child {
+  margin-top: 0;
 }
 
 .certificados {
